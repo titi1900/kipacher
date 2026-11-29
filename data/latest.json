@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T13:48:33.934649+00:00",
+    "generated_at": "2026-11-29T13:54:37.621130+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -1246,6 +1246,21 @@
       "prices": {}
     },
     {
+      "id": "8097",
+      "name": "Montpellier Avenue de La Justice",
+      "brand": null,
+      "type": "post_office",
+      "lat": 43.627199,
+      "lon": 3.875155,
+      "address": "Montpellier Avenue de La Justice, Rue Raoul Follereau, Aiguelongue, Hôpitaux-Facultés, Montpellier, Hérault, Occitanie, France métropolitaine, 34090, France",
+      "city": "Montpellier",
+      "postcode": "34090",
+      "opening_hours": null,
+      "price_count": 0,
+      "product_count": 0,
+      "prices": {}
+    },
+    {
       "id": "6431",
       "name": "Carrefour Market",
       "brand": "Carrefour Market",
@@ -1258,21 +1273,6 @@
       "opening_hours": null,
       "price_count": 1,
       "product_count": 1,
-      "prices": {}
-    },
-    {
-      "id": "2489",
-      "name": "Super U",
-      "brand": "Super U",
-      "type": "supermarket",
-      "lat": 43.622415,
-      "lon": 3.8992225,
-      "address": "Super U, Rue de Salaison, La Pompignane, Port Marianne, Castelnau-le-Lez, Montpellier, Hérault, Occitanie, France métropolitaine, 34170, France",
-      "city": "Castelnau-le-Lez",
-      "postcode": "34170",
-      "opening_hours": null,
-      "price_count": 27,
-      "product_count": 20,
       "prices": {}
     },
     {
@@ -3682,20 +3682,7 @@
       "opening_hours": null,
       "price_count": 288,
       "product_count": 280,
-      "prices": {
-        "3017620422003": {
-          "price": 4.05,
-          "available": true,
-          "promo": false,
-          "date": "2026-11-05"
-        },
-        "3017620429484": {
-          "price": 7.2,
-          "available": true,
-          "promo": false,
-          "date": "2026-11-05"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "7687",
