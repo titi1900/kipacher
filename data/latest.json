@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T16:28:03.213215+00:00",
+    "generated_at": "2026-12-01T23:22:48.384783+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -4431,6 +4431,21 @@
       "opening_hours": null,
       "price_count": 15,
       "product_count": 15,
+      "prices": {}
+    },
+    {
+      "id": "8120",
+      "name": "Carrefour Market",
+      "brand": "Carrefour Market",
+      "type": "supermarket",
+      "lat": 46.1674892,
+      "lon": -1.1389598,
+      "address": "Carrefour Market, 99, Boulevard de Cognehors, Saint-Éloi, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 0,
+      "product_count": 0,
       "prices": {}
     },
     {
