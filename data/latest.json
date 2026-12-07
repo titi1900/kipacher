@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T14:07:13.986664+00:00",
+    "generated_at": "2026-12-07T16:33:56.446631+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -1256,8 +1256,8 @@
       "city": "Montpellier",
       "postcode": "34090",
       "opening_hours": null,
-      "price_count": 0,
-      "product_count": 0,
+      "price_count": 3,
+      "product_count": 1,
       "prices": {}
     },
     {
@@ -2781,7 +2781,7 @@
       "postcode": "80000",
       "opening_hours": null,
       "price_count": 2,
-      "product_count": 0,
+      "product_count": 1,
       "prices": {}
     },
     {
@@ -3006,7 +3006,7 @@
       "postcode": "14000",
       "opening_hours": null,
       "price_count": 54,
-      "product_count": 29,
+      "product_count": 35,
       "prices": {}
     },
     {
@@ -3021,7 +3021,7 @@
       "postcode": "14000",
       "opening_hours": null,
       "price_count": 13,
-      "product_count": 5,
+      "product_count": 12,
       "prices": {}
     },
     {
@@ -3141,7 +3141,7 @@
       "postcode": "29200",
       "opening_hours": null,
       "price_count": 1,
-      "product_count": 0,
+      "product_count": 1,
       "prices": {}
     },
     {
@@ -3156,7 +3156,7 @@
       "postcode": "29200",
       "opening_hours": null,
       "price_count": 1,
-      "product_count": 0,
+      "product_count": 1,
       "prices": {}
     },
     {
@@ -5074,7 +5074,7 @@
       "city": "Valence",
       "postcode": "26000",
       "opening_hours": null,
-      "price_count": 10,
+      "price_count": 12,
       "product_count": 9,
       "prices": {}
     },
