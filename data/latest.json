@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T16:08:23.575202+00:00",
+    "generated_at": "2026-12-09T18:37:48.361068+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -274,7 +274,7 @@
       "city": "Lyon",
       "postcode": "69002",
       "opening_hours": null,
-      "price_count": 196,
+      "price_count": 344,
       "product_count": 179,
       "prices": {
         "3228857000906": {
@@ -2990,7 +2990,7 @@
       "city": "Caen",
       "postcode": "14000",
       "opening_hours": null,
-      "price_count": 37,
+      "price_count": 58,
       "product_count": 20,
       "prices": {}
     },
