@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T18:37:48.361068+00:00",
+    "generated_at": "2026-12-10T20:29:38.997516+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -274,7 +274,7 @@
       "city": "Lyon",
       "postcode": "69002",
       "opening_hours": null,
-      "price_count": 344,
+      "price_count": 345,
       "product_count": 179,
       "prices": {
         "3228857000906": {
