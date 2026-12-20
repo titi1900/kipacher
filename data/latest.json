@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T10:25:30.472008+00:00",
+    "generated_at": "2026-12-20T10:31:40.087296+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -114,8 +114,8 @@
       "price_count": 109,
       "product_count": 100,
       "prices": {
-        "3017620422003": {
-          "price": 4.59,
+        "3017620425035": {
+          "price": 8.79,
           "available": true,
           "promo": false,
           "date": "2025-01-21"
@@ -270,7 +270,14 @@
       "opening_hours": null,
       "price_count": 343,
       "product_count": 321,
-      "prices": {}
+      "prices": {
+        "3228857000906": {
+          "price": 1.79,
+          "available": true,
+          "promo": false,
+          "date": "2024-06-08"
+        }
+      }
     },
     {
       "id": "8069",
@@ -1320,14 +1327,7 @@
       "opening_hours": null,
       "price_count": 28,
       "product_count": 27,
-      "prices": {
-        "3017620422003": {
-          "price": 4.69,
-          "available": true,
-          "promo": false,
-          "date": "2024-12-25"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "4382",
@@ -1687,14 +1687,7 @@
       "opening_hours": null,
       "price_count": 61,
       "product_count": 56,
-      "prices": {
-        "3017620422003": {
-          "price": 3.35,
-          "available": true,
-          "promo": false,
-          "date": "2025-01-24"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "150",
@@ -1712,6 +1705,12 @@
       "prices": {
         "3017620422003": {
           "price": 3.25,
+          "available": true,
+          "promo": false,
+          "date": "2024-02-15"
+        },
+        "5449000054227": {
+          "price": 1.62,
           "available": true,
           "promo": false,
           "date": "2024-02-15"
@@ -2391,7 +2390,26 @@
       "opening_hours": null,
       "price_count": 571,
       "product_count": 536,
-      "prices": {}
+      "prices": {
+        "3017620425035": {
+          "price": 6.55,
+          "available": true,
+          "promo": false,
+          "date": "2025-01-21"
+        },
+        "3017620429484": {
+          "price": 5.68,
+          "available": true,
+          "promo": false,
+          "date": "2025-01-21"
+        },
+        "3155250358788": {
+          "price": 2.77,
+          "available": true,
+          "promo": false,
+          "date": "2024-12-28"
+        }
+      }
     },
     {
       "id": "5706",
@@ -2904,21 +2922,6 @@
       "prices": {}
     },
     {
-      "id": "1918",
-      "name": "Carrefour",
-      "brand": "Carrefour",
-      "type": "supermarket",
-      "lat": 49.4702313,
-      "lon": 1.094026,
-      "address": "Carrefour, Rue François Perroux, Parc d'activités technologiques La Vatine, Mont-Saint-Aignan, Rouen, Seine-Maritime, Normandie, France métropolitaine, 76130, France",
-      "city": "Mont-Saint-Aignan",
-      "postcode": "76130",
-      "opening_hours": null,
-      "price_count": 1,
-      "product_count": 1,
-      "prices": {}
-    },
-    {
       "id": "2627",
       "name": "E.Leclerc",
       "brand": "E.Leclerc",
@@ -2959,7 +2962,7 @@
       "city": "Caen",
       "postcode": "14000",
       "opening_hours": null,
-      "price_count": 70,
+      "price_count": 72,
       "product_count": 34,
       "prices": {}
     },
@@ -2974,7 +2977,7 @@
       "city": "Caen",
       "postcode": "14000",
       "opening_hours": null,
-      "price_count": 59,
+      "price_count": 60,
       "product_count": 35,
       "prices": {}
     },
@@ -3681,14 +3684,7 @@
       "opening_hours": null,
       "price_count": 288,
       "product_count": 280,
-      "prices": {
-        "3017620422003": {
-          "price": 4.05,
-          "available": true,
-          "promo": false,
-          "date": "2026-11-05"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "7687",
@@ -3799,6 +3795,12 @@
           "available": true,
           "promo": false,
           "date": "2025-07-16"
+        },
+        "3017620429484": {
+          "price": 6.89,
+          "available": true,
+          "promo": false,
+          "date": "2025-07-16"
         }
       }
     },
@@ -3815,7 +3817,14 @@
       "opening_hours": null,
       "price_count": 332,
       "product_count": 325,
-      "prices": {}
+      "prices": {
+        "3017620422003": {
+          "price": 4.39,
+          "available": true,
+          "promo": false,
+          "date": "2026-07-28"
+        }
+      }
     },
     {
       "id": "5793",
@@ -3905,14 +3914,7 @@
       "opening_hours": null,
       "price_count": 3525,
       "product_count": 3519,
-      "prices": {
-        "3155250358788": {
-          "price": 2.86,
-          "available": true,
-          "promo": false,
-          "date": "2025-09-17"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "7247",
@@ -4380,6 +4382,741 @@
       "prices": {}
     },
     {
+      "id": "5767",
+      "name": "Naturalia",
+      "brand": "Naturalia",
+      "type": "supermarket",
+      "lat": 46.1625545,
+      "lon": -1.1498974,
+      "address": "Naturalia, 13, Rue du Minage, Porte Royale, La Trompette, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 162,
+      "product_count": 147,
+      "prices": {}
+    },
+    {
+      "id": "5836",
+      "name": "Monoprix",
+      "brand": "Monoprix",
+      "type": "supermarket",
+      "lat": 46.1587767,
+      "lon": -1.1540832,
+      "address": "Monoprix, 28, Rue du Palais, Le Gabut, Le Pérot, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 47,
+      "product_count": 46,
+      "prices": {}
+    },
+    {
+      "id": "5834",
+      "name": "Carrefour City",
+      "brand": "Carrefour City",
+      "type": "convenience",
+      "lat": 46.1626648,
+      "lon": -1.149651,
+      "address": "Carrefour City, Rue du Minage, Porte Royale, La Trompette, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 15,
+      "product_count": 15,
+      "prices": {}
+    },
+    {
+      "id": "8120",
+      "name": "Carrefour Market",
+      "brand": "Carrefour Market",
+      "type": "supermarket",
+      "lat": 46.1674892,
+      "lon": -1.1389598,
+      "address": "Carrefour Market, 99, Boulevard de Cognehors, Saint-Éloi, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 0,
+      "product_count": 0,
+      "prices": {}
+    },
+    {
+      "id": "4948",
+      "name": "Intermarché Super",
+      "brand": "Intermarché Super",
+      "type": "supermarket",
+      "lat": 46.1746592,
+      "lon": -1.1461401,
+      "address": "Intermarché Super, Rue Roland Garros, Le Prieuré, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 3,
+      "product_count": 3,
+      "prices": {}
+    },
+    {
+      "id": "5751",
+      "name": "La Rochelle - Villeneuve Intermarché",
+      "brand": null,
+      "type": "recycling",
+      "lat": 46.1526629,
+      "lon": -1.1262833,
+      "address": "La Rochelle - Villeneuve Intermarché, Avenue du 14 Juillet, Villeneuve Les Salines, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 228,
+      "product_count": 219,
+      "prices": {}
+    },
+    {
+      "id": "5753",
+      "name": "La Rochelle - Villeneuve Lidl",
+      "brand": null,
+      "type": "recycling",
+      "lat": 46.1519312,
+      "lon": -1.1214866,
+      "address": "La Rochelle - Villeneuve Lidl, Avenue Billaud Varenne, Villeneuve Les Salines, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17000, France",
+      "city": "La Rochelle",
+      "postcode": "17000",
+      "opening_hours": null,
+      "price_count": 63,
+      "product_count": 61,
+      "prices": {}
+    },
+    {
+      "id": "3170",
+      "name": "Colibri, bio et local",
+      "brand": null,
+      "type": "supermarket",
+      "lat": 46.173308,
+      "lon": -1.1181054,
+      "address": "Colibri, bio et local, 13, Rue du 14 Juillet, Zone commerciale de Beaulieu, Puilboreau, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17138, France",
+      "city": "Puilboreau",
+      "postcode": "17138",
+      "opening_hours": null,
+      "price_count": 2,
+      "product_count": 2,
+      "prices": {}
+    },
+    {
+      "id": "5925",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 46.176567,
+      "lon": -1.1108118,
+      "address": "Lidl, Rue du 18 Juin, Zone commerciale de Beaulieu, Pointe des Gonthières, Puilboreau, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17138, France",
+      "city": "Puilboreau",
+      "postcode": "17138",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "5302",
+      "name": "Carrefour",
+      "brand": "Carrefour",
+      "type": "supermarket",
+      "lat": 46.1107933,
+      "lon": -1.1051257,
+      "address": "Carrefour, Chemin des Russons, Zone d'activité des Fourneaux, Les Russons, Angoulins, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17690, France",
+      "city": "Angoulins",
+      "postcode": "17690",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "7563",
+      "name": "Maison Francis Miot",
+      "brand": null,
+      "type": "restaurant",
+      "lat": 43.2952482,
+      "lon": -0.3731286,
+      "address": "Maison Francis Miot, Rue du Maréchal Joffre, Quartier du Hédas, Centre Ville, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64000, France",
+      "city": "Pau",
+      "postcode": "64000",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "4034",
+      "name": "Casino Shop",
+      "brand": "Casino Shop",
+      "type": "supermarket",
+      "lat": 43.3012001,
+      "lon": -0.3751906,
+      "address": "Casino Shop, Avenue de la Résistance, Quartier du Hédas, Centre Ville, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64000, France",
+      "city": "Pau",
+      "postcode": "64000",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "572",
+      "name": "E. Leclerc",
+      "brand": "E. Leclerc",
+      "type": "supermarket",
+      "lat": 43.2806102,
+      "lon": -0.3598639,
+      "address": "E. Leclerc, Avenue du Général de Gaulle, Mazères-Lezons, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64110, France",
+      "city": "Mazères-Lezons",
+      "postcode": "64110",
+      "opening_hours": null,
+      "price_count": 4,
+      "product_count": 4,
+      "prices": {}
+    },
+    {
+      "id": "3758",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 43.3118781,
+      "lon": -0.3567964,
+      "address": "Lidl, Avenue du Loup, Berlioz - Lau - Péboué, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64000, France",
+      "city": "Pau",
+      "postcode": "64000",
+      "opening_hours": null,
+      "price_count": 3,
+      "product_count": 3,
+      "prices": {}
+    },
+    {
+      "id": "2912",
+      "name": "Lidl Mermoz Pau",
+      "brand": "Mondial Relay",
+      "type": "parcel_locker",
+      "lat": 43.3215826,
+      "lon": -0.3789199,
+      "address": "Lidl Mermoz Pau, Avenue Jean Mermoz, Lotissement Le Clos de Méon, Pau Nord, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64000, France",
+      "city": "Pau",
+      "postcode": "64000",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "7535",
+      "name": "Carrefour",
+      "brand": null,
+      "type": "bicycle_parking",
+      "lat": 43.3168018,
+      "lon": -0.4271515,
+      "address": "Carrefour, Boulevard de l'Europe, Lescar, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64230, France",
+      "city": "Lescar",
+      "postcode": "64230",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "4009",
+      "name": "Carrefour Banque",
+      "brand": null,
+      "type": "bank",
+      "lat": 43.316415,
+      "lon": -0.4285595,
+      "address": "Carrefour Banque, 8, Rue Jean Jaurès, Lescar, Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64230, France",
+      "city": "Lescar",
+      "postcode": "64230",
+      "opening_hours": null,
+      "price_count": 0,
+      "product_count": 0,
+      "prices": {}
+    },
+    {
+      "id": "5880",
+      "name": "Spar",
+      "brand": "Spar",
+      "type": "supermarket",
+      "lat": 43.4913695,
+      "lon": -1.4752988,
+      "address": "Spar, Rue Victor Hugo, Lapurdi, Grand Bayonne, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France",
+      "city": "Bayonne",
+      "postcode": "64100",
+      "opening_hours": null,
+      "price_count": 2,
+      "product_count": 2,
+      "prices": {}
+    },
+    {
+      "id": "1944",
+      "name": "Bar du marché",
+      "brand": null,
+      "type": "restaurant",
+      "lat": 43.4895477,
+      "lon": -1.4755995,
+      "address": "Bar du marché, Rue des Basques, Ville en Bois, Lapurdi, Grand Bayonne, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France",
+      "city": "Bayonne",
+      "postcode": "64100",
+      "opening_hours": null,
+      "price_count": 4,
+      "product_count": 0,
+      "prices": {}
+    },
+    {
+      "id": "1604",
+      "name": "Otsokop",
+      "brand": null,
+      "type": "convenience",
+      "lat": 43.5021058,
+      "lon": -1.4680965,
+      "address": "Otsokop, 1, Avenue de Lattre de Tassigny, Amade, Lapurdi, Citadelle, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France",
+      "city": "Bayonne",
+      "postcode": "64100",
+      "opening_hours": null,
+      "price_count": 8,
+      "product_count": 8,
+      "prices": {}
+    },
+    {
+      "id": "1165",
+      "name": "Giant",
+      "brand": "Giant",
+      "type": "bicycle",
+      "lat": 43.4911765,
+      "lon": -1.4931589,
+      "address": "Giant, Rue Arnaud Détroyat, Los Pontòts, Lapurdi, Forum, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France",
+      "city": "Bayonne",
+      "postcode": "64100",
+      "opening_hours": null,
+      "price_count": 3,
+      "product_count": 3,
+      "prices": {}
+    },
+    {
+      "id": "1164",
+      "name": "But",
+      "brand": "But",
+      "type": "furniture",
+      "lat": 43.4894103,
+      "lon": -1.4949094,
+      "address": "But, Avenue Roger Maylie, Los Pontòts, Lapurdi, Forum, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France",
+      "city": "Bayonne",
+      "postcode": "64100",
+      "opening_hours": null,
+      "price_count": 3,
+      "product_count": 3,
+      "prices": {}
+    },
+    {
+      "id": "2085",
+      "name": "E.Leclerc",
+      "brand": "E.Leclerc",
+      "type": "supermarket",
+      "lat": 43.4849094,
+      "lon": -1.5031475,
+      "address": "E.Leclerc, Giratoire de l'Union, Lapurdi, Busquet, Anglet, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64600, France",
+      "city": "Anglet",
+      "postcode": "64600",
+      "opening_hours": null,
+      "price_count": 19,
+      "product_count": 18,
+      "prices": {}
+    },
+    {
+      "id": "2847",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 43.4939083,
+      "lon": -1.5094649,
+      "address": "Lidl, Allée de la Clairière, Lapurdi, Courbois, Anglet, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64600, France",
+      "city": "Anglet",
+      "postcode": "64600",
+      "opening_hours": null,
+      "price_count": 16,
+      "product_count": 16,
+      "prices": {}
+    },
+    {
+      "id": "494",
+      "name": "C.Cial Ametzondo",
+      "brand": null,
+      "type": "bus_stop",
+      "lat": 43.4806804,
+      "lon": -1.4427777,
+      "address": "C.Cial Ametzondo, Avenue du Portou, Lapurdi, Ametzondo, Saint-Pierre-d'Irube, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64990, France",
+      "city": "Saint-Pierre-d'Irube",
+      "postcode": "64990",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "5862",
+      "name": "Marché de Quintaou",
+      "brand": null,
+      "type": "marketplace",
+      "lat": 43.4837557,
+      "lon": -1.5123151,
+      "address": "Marché de Quintaou, Esplanade de Quintaou, Lapurdi, Saint Jean, Anglet, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64600, France",
+      "city": "Anglet",
+      "postcode": "64600",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "1127",
+      "name": "E.Leclerc",
+      "brand": "E.Leclerc",
+      "type": "supermarket",
+      "lat": 43.493225,
+      "lon": -1.5202165,
+      "address": "E.Leclerc, 43, Rue du Bois Belin, Lapurdi, La Butte aux Cailles, Anglet, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64600, France",
+      "city": "Anglet",
+      "postcode": "64600",
+      "opening_hours": null,
+      "price_count": 133,
+      "product_count": 125,
+      "prices": {}
+    },
+    {
+      "id": "1945",
+      "name": "Halles 5 cantons",
+      "brand": null,
+      "type": "marketplace",
+      "lat": 43.4944588,
+      "lon": -1.5291625,
+      "address": "Halles 5 cantons, Avenue de la Chambre d'Amour, Lapurdi, Cinq Cantons, Anglet, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64600, France",
+      "city": "Anglet",
+      "postcode": "64600",
+      "opening_hours": null,
+      "price_count": 10,
+      "product_count": 0,
+      "prices": {}
+    },
+    {
+      "id": "1247",
+      "name": "Ma boutique d'Asie",
+      "brand": null,
+      "type": "convenience",
+      "lat": 43.5342729,
+      "lon": -1.4606365,
+      "address": "Ma boutique d'Asie, 40, Boulevard Jacques Duclos, Lapurdi, Tarnos, Dax, Landes, Nouvelle-Aquitaine, France métropolitaine, 40220, France",
+      "city": "Tarnos",
+      "postcode": "40220",
+      "opening_hours": null,
+      "price_count": 2,
+      "product_count": 2,
+      "prices": {}
+    },
+    {
+      "id": "1846",
+      "name": "E. Leclerc",
+      "brand": "E. Leclerc",
+      "type": "supermarket",
+      "lat": 42.6868585,
+      "lon": 2.8843544,
+      "address": "E. Leclerc, Avenue Fernand de Chefdebien, Le Clos des Arcades, Mailloles, Perpignan, Pyrénées-Orientales, Occitanie, France métropolitaine, 66000, France",
+      "city": "Perpignan",
+      "postcode": "66000",
+      "opening_hours": null,
+      "price_count": 86,
+      "product_count": 79,
+      "prices": {}
+    },
+    {
+      "id": "7287",
+      "name": "Intermarché Hyper",
+      "brand": "Intermarché Hyper",
+      "type": "supermarket",
+      "lat": 42.6924064,
+      "lon": 2.9190406,
+      "address": "Intermarché Hyper, 4, Rue Louis Joseph Gay-Lussac, Zone Commerciale du Mas Guérido, Mas Guérido, Cabestany, Perpignan, Pyrénées-Orientales, Occitanie, France métropolitaine, 66330, France",
+      "city": "Cabestany",
+      "postcode": "66330",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "900",
+      "name": "Intermarché",
+      "brand": "Intermarché",
+      "type": "supermarket",
+      "lat": 42.6634131,
+      "lon": 2.8447344,
+      "address": "Intermarché, Chemin du Mas Gaffard, Les Jardins de la Coba 3, Mas de les Coves, Canohès, Perpignan, Pyrénées-Orientales, Occitanie, France métropolitaine, 66680, France",
+      "city": "Canohès",
+      "postcode": "66680",
+      "opening_hours": null,
+      "price_count": 3,
+      "product_count": 2,
+      "prices": {}
+    },
+    {
+      "id": "422",
+      "name": "Carrefour City",
+      "brand": "Carrefour City",
+      "type": "supermarket",
+      "lat": 43.9468606,
+      "lon": 4.8058697,
+      "address": "Carrefour City, 23, Rue de la République, Jaurès - République, Quartier Centre, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84000, France",
+      "city": "Avignon",
+      "postcode": "84000",
+      "opening_hours": null,
+      "price_count": 23,
+      "product_count": 23,
+      "prices": {}
+    },
+    {
+      "id": "418",
+      "name": "Carrefour City",
+      "brand": "Carrefour City",
+      "type": "supermarket",
+      "lat": 43.9494033,
+      "lon": 4.811952,
+      "address": "Carrefour City, 10, Rue du Portail Matheron, Quartier Centre, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84000, France",
+      "city": "Avignon",
+      "postcode": "84000",
+      "opening_hours": null,
+      "price_count": 142,
+      "product_count": 6,
+      "prices": {}
+    },
+    {
+      "id": "6174",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 43.9524727,
+      "lon": 4.8313474,
+      "address": "Lidl, Route de Lyon, Croisière, Quartier Nord, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84000, France",
+      "city": "Avignon",
+      "postcode": "84000",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "3202",
+      "name": "Centre Commercial E.Leclerc",
+      "brand": "Centre Commercial E.Leclerc",
+      "type": "supermarket",
+      "lat": 43.9605706,
+      "lon": 4.7471525,
+      "address": "Centre Commercial E.Leclerc, Avenue de Tavel, Grand Angles, Le Cros de Palus, Les Angles, Nîmes, Gard, Occitanie, France métropolitaine, 30133, France",
+      "city": "Les Angles",
+      "postcode": "30133",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "2295",
+      "name": "Le Pontet Auchan",
+      "brand": null,
+      "type": "post_office",
+      "lat": 43.9825467,
+      "lon": 4.8818048,
+      "address": "Le Pontet Auchan, Entrée Auchan, Zone commerciale Avignon Nord, Le Pontet, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84130, France",
+      "city": "Le Pontet",
+      "postcode": "84130",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "5105",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 43.9550183,
+      "lon": 4.9023239,
+      "address": "Lidl, Route de Morières, Vedène, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84270, France",
+      "city": "Vedène",
+      "postcode": "84270",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "865",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 43.9880426,
+      "lon": 4.901682,
+      "address": "Lidl, Rue de la Groseillère, Vedène, Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84270, France",
+      "city": "Vedène",
+      "postcode": "84270",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "816",
+      "name": "Lidl",
+      "brand": "Lidl",
+      "type": "supermarket",
+      "lat": 44.9348092,
+      "lon": 4.9067029,
+      "address": "Lidl, 153, Avenue de Romans, Barnave, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26000, France",
+      "city": "Valence",
+      "postcode": "26000",
+      "opening_hours": null,
+      "price_count": 2,
+      "product_count": 2,
+      "prices": {}
+    },
+    {
+      "id": "2380",
+      "name": "Biocoop",
+      "brand": "Biocoop",
+      "type": "supermarket",
+      "lat": 44.9178674,
+      "lon": 4.8852061,
+      "address": "Biocoop, Avenue Victor Hugo, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26000, France",
+      "city": "Valence",
+      "postcode": "26000",
+      "opening_hours": null,
+      "price_count": 2,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "7017",
+      "name": "Auchan",
+      "brand": "Auchan",
+      "type": "supermarket",
+      "lat": 44.9377521,
+      "lon": 4.8653143,
+      "address": "Auchan, 1449, Avenue de la République, Les Fourniers, Guilherand-Granges, Tournon-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France métropolitaine, 07500, France",
+      "city": "Guilherand-Granges",
+      "postcode": "07500",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "7902",
+      "name": "E.Leclerc",
+      "brand": "E.Leclerc",
+      "type": "supermarket",
+      "lat": 44.909828,
+      "lon": 4.8830193,
+      "address": "E.Leclerc, Allée Sainte-Beuve, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26000, France",
+      "city": "Valence",
+      "postcode": "26000",
+      "opening_hours": null,
+      "price_count": 14,
+      "product_count": 12,
+      "prices": {}
+    },
+    {
+      "id": "4553",
+      "name": "Action",
+      "brand": "Action",
+      "type": "variety_store",
+      "lat": 44.9082061,
+      "lon": 4.8839442,
+      "address": "Action, Avenue Victor Hugo, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26000, France",
+      "city": "Valence",
+      "postcode": "26000",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "1870",
+      "name": "Centre commercial E. Leclerc",
+      "brand": "Centre commercial E. Leclerc",
+      "type": "supermarket",
+      "lat": 44.9587878,
+      "lon": 4.8817274,
+      "address": "Centre commercial E. Leclerc, Rue des Alouettes, Zone commerciale des Chabaneries, Bourg-lès-Valence, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26500, France",
+      "city": "Bourg-lès-Valence",
+      "postcode": "26500",
+      "opening_hours": null,
+      "price_count": 36,
+      "product_count": 33,
+      "prices": {}
+    },
+    {
+      "id": "1862",
+      "name": "Intermarché",
+      "brand": "Intermarché",
+      "type": "supermarket",
+      "lat": 44.9173311,
+      "lon": 4.8621515,
+      "address": "Intermarché, Chemin du Ruisseau, Les Freydières, Guérimbet, Soyons, Tournon-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France métropolitaine, 07130, France",
+      "city": "Soyons",
+      "postcode": "07130",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "2628",
+      "name": "Grand Frais",
+      "brand": null,
+      "type": "convenience",
+      "lat": 44.960281,
+      "lon": 4.8893941,
+      "address": "Grand Frais, Allée Ninon Vallin, Bourg-lès-Valence, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26500, France",
+      "city": "Bourg-lès-Valence",
+      "postcode": "26500",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "1147",
+      "name": "E.Leclerc Drive",
+      "brand": "E.Leclerc Drive",
+      "type": "outpost",
+      "lat": 44.9608149,
+      "lon": 4.8809562,
+      "address": "E.Leclerc Drive, Avenue de la Résistance, Bourg-lès-Valence, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26500, France",
+      "city": "Bourg-lès-Valence",
+      "postcode": "26500",
+      "opening_hours": null,
+      "price_count": 1,
+      "product_count": 1,
+      "prices": {}
+    },
+    {
+      "id": "4432",
+      "name": "relay",
+      "brand": "Relay",
+      "type": "newsagent",
+      "lat": 44.9916776,
+      "lon": 4.9786096,
+      "address": "relay, Rue d'Alembert, Parc d'activités de Rovaltain - Valence TGV, Alixan, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26300, France",
+      "city": "Alixan",
+      "postcode": "26300",
+      "opening_hours": null,
+      "price_count": 17,
+      "product_count": 17,
+      "prices": {}
+    },
+    {
       "id": "6384",
       "name": "Decathlon City - Annecy",
       "brand": null,
@@ -4452,14 +5189,7 @@
       "opening_hours": null,
       "price_count": 174,
       "product_count": 153,
-      "prices": {
-        "3017620422003": {
-          "price": 3.93,
-          "available": true,
-          "promo": false,
-          "date": "2025-06-03"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "137",
