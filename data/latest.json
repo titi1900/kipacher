@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T12:21:43.146867+00:00",
+    "generated_at": "2026-12-23T11:56:58.814774+00:00",
     "source": "open-prices+openfoodfacts",
     "version": "1.2",
     "currency": "EUR",
@@ -114,12 +114,6 @@
       "price_count": 109,
       "product_count": 100,
       "prices": {
-        "3017620422003": {
-          "price": 4.59,
-          "available": true,
-          "promo": false,
-          "date": "2025-01-21"
-        },
         "3017620425035": {
           "price": 8.79,
           "available": true,
@@ -1693,14 +1687,7 @@
       "opening_hours": null,
       "price_count": 61,
       "product_count": 56,
-      "prices": {
-        "3017620422003": {
-          "price": 3.35,
-          "available": true,
-          "promo": false,
-          "date": "2025-01-24"
-        }
-      }
+      "prices": {}
     },
     {
       "id": "150",
@@ -3823,12 +3810,6 @@
       "price_count": 117,
       "product_count": 116,
       "prices": {
-        "3017620425035": {
-          "price": 7.95,
-          "available": true,
-          "promo": false,
-          "date": "2025-07-16"
-        },
         "3017620429484": {
           "price": 6.89,
           "available": true,
@@ -3953,7 +3934,20 @@
       "opening_hours": null,
       "price_count": 3525,
       "product_count": 3518,
-      "prices": {}
+      "prices": {
+        "3274080005003": {
+          "price": 0.33,
+          "available": true,
+          "promo": false,
+          "date": "2025-09-17"
+        },
+        "3155250358788": {
+          "price": 2.86,
+          "available": true,
+          "promo": false,
+          "date": "2025-09-17"
+        }
+      }
     },
     {
       "id": "7247",
@@ -5335,7 +5329,7 @@
       "brand": "Ferrero Technical Services Srl",
       "quantity": "304 g",
       "category": null,
-      "image": "https://images.openfoodfacts.org/images/products/800/050/031/0427/front_fr.605.200.jpg"
+      "image": "https://images.openfoodfacts.org/images/products/800/050/031/0427/front_fr.607.200.jpg"
     },
     "5449000000996": {
       "ean": "5449000000996",
